@@ -1,1 +1,1 @@
-# C-practice
+# C Practice and Data Structures 
